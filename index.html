@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Metadata -->
+    <title>Jinesh K. Suthar | Senior Software Engineer & Backend Specialist</title>
+    <meta name="description" content="Jinesh K. Suthar is a Senior Backend Engineer & Laravel Specialist with 8+ years of experience building secure APIs, payment systems (Stripe, Razorpay), and scalable systems.">
+    <meta name="keywords" content="Jinesh K. Suthar, Senior Software Engineer, Backend Developer, PHP, Laravel, CodeIgniter, REST API, Payment Integration, Stripe, Razorpay, MySQL, SSO, Keycloak">
+    <meta name="author" content="Jinesh K. Suthar">
+    <meta name="robots" content="index, follow">
+    
+    <!-- GEO/Regional Metadata -->
+    <meta name="geo.region" content="IN-GJ">
+    <meta name="geo.placename" content="Gujarat, India">
+    <meta name="geo.position" content="23.0225;72.5714">
+    <meta name="ICBM" content="23.0225, 72.5714">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Jinesh K. Suthar | Senior Software Engineer & Backend Specialist">
+    <meta property="og:description" content="Backend Specialist with 8+ years of experience in PHP, Laravel, MySQL, REST APIs, and Payment Gateway systems. Explore projects, skills, and interactive developer terminal.">
+    <meta property="og:url" content="https://github.com/jin35h">
+    <meta property="og:image" content="profile.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jinesh K. Suthar | Senior Software Engineer & Backend Specialist">
+    <meta name="twitter:description" content="Backend Specialist with 8+ years of experience in PHP, Laravel, MySQL, REST APIs, and Payment Gateway systems.">
+    <meta name="twitter:image" content="profile.jpg">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AEO / JSON-LD Structured Data for Search and AI Engines -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Jinesh K. Suthar",
+      "jobTitle": "Senior Software Engineer",
+      "description": "Backend-focused Senior Software Engineer with 8+ years of experience building scalable, secure, and high-performance web applications using PHP, Laravel, MySQL, REST APIs, and Stripe/Razorpay integrations.",
+      "email": "jin35h5uth4r@gmail.com",
+      "image": "profile.jpg",
+      "url": "https://github.com/jin35h",
+      "sameAs": [
+        "https://www.linkedin.com/in/jinesh-k-suthar/",
+        "https://github.com/jin35h",
+        "https://www.facebook.com/jinesh.suthar.3",
+        "https://www.instagram.com/jinesh_k_suthar/"
+      ],
+      "knowsAbout": [
+        "PHP", "Laravel", "CodeIgniter", "REST APIs", "MySQL Optimization", "Stripe Integration", 
+        "Razorpay Integration", "PayPal Integration", "Braintree Integration", "Keycloak SSO", 
+        "Webhooks", "Subscription Billing Systems", "Database Indexing", "AJAX", "jQuery"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Gujarat",
+        "addressCountry": "India"
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            --bg-dark: #070a13;
+            --bg-card: rgba(13, 20, 38, 0.4);
+            --bg-card-hover: rgba(17, 27, 51, 0.6);
+            --border-color: rgba(255, 255, 255, 0.08);
+            --accent-primary: #10b981; /* Emerald green */
+            --accent-secondary: #06b6d4; /* Electric cyan */
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(var(--bg-dark) 40%, transparent 100%),
+                radial-gradient(rgba(16, 185, 129, 0.08) 1px, transparent 0),
+                radial-gradient(rgba(6, 182, 212, 0.05) 1.5px, transparent 0);
+            background-size: 100% 100%, 24px 24px, 48px 48px;
+            background-attachment: fixed;
+        }
+
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Glassmorphism Classes */
+        .glass-panel {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-panel:hover {
+            border-color: rgba(6, 182, 212, 0.3);
+            box-shadow: 0 10px 30px -10px rgba(6, 182, 212, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .glass-header {
+            background: rgba(7, 10, 19, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        /* Dynamic Glow Orbs */
+        .glow-orb {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 70%);
+            filter: blur(40px);
+            z-index: -1;
+            pointer-events: none;
+            animation: breathe 10s infinite alternate ease-in-out;
+        }
+
+        .glow-orb-cyan {
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.12) 0%, transparent 70%);
+        }
+
+        @keyframes breathe {
+            0% { transform: scale(1) translate(0, 0); opacity: 0.6; }
+            100% { transform: scale(1.2) translate(30px, 20px); opacity: 1; }
+        }
+
+        /* Profile Ring Pulse */
+        .avatar-container::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+            border-radius: 50%;
+            z-index: -1;
+            animation: pulse-ring 3s infinite linear;
+        }
+
+        @keyframes pulse-ring {
+            0% { transform: scale(1); opacity: 1; filter: blur(2px); }
+            50% { transform: scale(1.05); opacity: 0.8; filter: blur(6px); }
+            100% { transform: scale(1); opacity: 1; filter: blur(2px); }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-dark);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-primary);
+        }
+
+        /* Typing cursor styling */
+        .typing-text::after {
+            content: '|';
+            animation: blink 0.8s infinite;
+            color: var(--accent-secondary);
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        /* Scroll Reveal Utility */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Floating tag anim */
+        .float-tag {
+            animation: float 4s infinite alternate ease-in-out;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-10px); }
+        }
+
+        /* Interactive terminal styles */
+        .terminal-btn {
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .terminal-btn:hover {
+            background: rgba(255, 255, 255, 0.05);
+            color: #fff;
+        }
+    </style>
+    <!-- Include Tailwind CSS (for layout utilities) since it facilitates rapid modern responsive layouts, using custom rules for color definitions -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#070a13',
+                        emeraldAccent: '#10b981',
+                        cyanAccent: '#06b6d4',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="relative">
+
+    <!-- Background Glow Orbs -->
+    <div class="glow-orb top-[10%] left-[5%]" style="animation-delay: 0s;"></div>
+    <div class="glow-orb glow-orb-cyan top-[30%] right-[10%]" style="animation-delay: 2s;"></div>
+    <div class="glow-orb top-[60%] left-[15%]" style="animation-delay: 4s;"></div>
+    <div class="glow-orb glow-orb-cyan top-[80%] right-[5%]" style="animation-delay: 1s;"></div>
+
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="mono text-xl font-bold tracking-tight text-white flex items-center gap-2">
+                <span class="text-emeraldAccent">&lt;</span>Jinesh<span class="text-cyanAccent">.dev /&gt;</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                <a href="#about" class="hover:text-emeraldAccent transition-colors">About</a>
+                <a href="#expertise" class="hover:text-emeraldAccent transition-colors">Expertise</a>
+                <a href="#terminal" class="hover:text-emeraldAccent transition-colors">Console</a>
+                <a href="#projects" class="hover:text-emeraldAccent transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-emeraldAccent transition-colors">Contact</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-4">
+                <a href="https://github.com/jin35h" target="_blank" class="text-gray-400 hover:text-white transition-colors text-lg" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/jinesh-k-suthar/" target="_blank" class="text-gray-400 hover:text-white transition-colors text-lg" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#contact" class="px-4 py-2 rounded-full border border-emeraldAccent/30 text-emeraldAccent hover:bg-emeraldAccent/10 text-xs font-semibold uppercase tracking-wider transition-all">
+                    Let's Connect
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-300 hover:text-white text-xl" aria-label="Toggle Navigation Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-white/5 bg-darkBg/95 backdrop-blur-lg px-6 py-4 flex flex-col gap-4 text-center">
+            <a href="#about" class="text-gray-300 hover:text-emeraldAccent py-2">About</a>
+            <a href="#expertise" class="text-gray-300 hover:text-emeraldAccent py-2">Expertise</a>
+            <a href="#terminal" class="text-gray-300 hover:text-emeraldAccent py-2">Console</a>
+            <a href="#projects" class="text-gray-300 hover:text-emeraldAccent py-2">Projects</a>
+            <a href="#contact" class="text-gray-300 hover:text-emeraldAccent py-2">Contact</a>
+            <div class="flex justify-center gap-6 py-2 border-t border-white/5 mt-2">
+                <a href="https://github.com/jin35h" target="_blank" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/jinesh-k-suthar/" target="_blank" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen pt-32 pb-20 px-6 flex items-center" id="hero">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Info Block -->
+            <div class="lg:col-span-7 flex flex-col justify-center text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldAccent/10 border border-emeraldAccent/20 text-emeraldAccent text-sm font-semibold mb-6 w-fit mx-auto lg:mx-0">
+                    <span class="flex h-2 w-2 relative">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emeraldAccent opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-2 w-2 bg-emeraldAccent"></span>
+                    </span>
+                    Available for Architecture & Integration Projects
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white mb-4">
+                    Jinesh K. Suthar
+                </h1>
+                
+                <h2 class="text-xl sm:text-2xl font-medium text-cyanAccent mono mb-6 min-h-[40px]">
+                    &gt; <span class="typing-text" id="typewriter-text"></span>
+                </h2>
+                
+                <p class="text-gray-400 text-base sm:text-lg max-w-xl leading-relaxed mb-8 mx-auto lg:mx-0">
+                    Senior Software Engineer with <strong>8+ years</strong> of specialization in building secure payment integrations, subscription pipelines, robust REST APIs, and database-optimized backends using <strong>Laravel & PHP</strong>.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                    <a href="#projects" class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-emeraldAccent hover:bg-emeraldAccent/90 text-darkBg font-bold transition-all text-center shadow-lg shadow-emeraldAccent/25">
+                        <i class="fas fa-code-branch mr-2"></i> Explore Projects
+                    </a>
+                    <a href="#terminal" class="w-full sm:w-auto px-8 py-3.5 rounded-lg border border-white/10 hover:border-cyanAccent hover:bg-cyanAccent/5 text-white mono transition-all text-center">
+                        visitor@jin:~# launch_terminal
+                    </a>
+                </div>
+                
+                <!-- Quick stats -->
+                <div class="grid grid-cols-3 gap-6 pt-12 border-t border-white/5 mt-12 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white">8+</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-wider font-semibold">Years Experience</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white">10+</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-wider font-semibold">Vercel Apps</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white">100%</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-wider font-semibold">API Reliability</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Avatar Graphic -->
+            <div class="lg:col-span-5 flex justify-center items-center">
+                <div class="relative w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96 avatar-container">
+                    <div class="absolute inset-0 rounded-full overflow-hidden border-2 border-white/10 shadow-2xl bg-slate-900">
+                        <img src="profile.jpg" alt="Jinesh K. Suthar Portrait" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out">
+                    </div>
+                    
+                    <!-- Decorative floating widgets -->
+                    <div class="absolute -right-4 top-1/4 glass-panel px-4 py-2 flex items-center gap-3 float-tag border border-emeraldAccent/20">
+                        <span class="text-emeraldAccent text-xl"><i class="fab fa-laravel"></i></span>
+                        <div class="text-left">
+                            <div class="text-[10px] text-gray-500 font-semibold uppercase">Framework</div>
+                            <div class="text-xs font-bold text-white">Laravel Core</div>
+                        </div>
+                    </div>
+
+                    <div class="absolute -left-6 bottom-1/4 glass-panel px-4 py-2 flex items-center gap-3 float-tag border border-cyanAccent/20" style="animation-delay: -2s;">
+                        <span class="text-cyanAccent text-xl"><i class="fas fa-credit-card"></i></span>
+                        <div class="text-left">
+                            <div class="text-[10px] text-gray-500 font-semibold uppercase">Integrations</div>
+                            <div class="text-xs font-bold text-white">Stripe & Razorpay</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="py-24 px-6 border-t border-white/5 bg-slate-950/20" id="about">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-xs uppercase font-extrabold tracking-widest text-emeraldAccent mb-3">About Me</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white mb-6">Designing High-Performance Core Architectures</h3>
+                <div class="h-1 w-20 bg-gradient-to-r from-emeraldAccent to-cyanAccent mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center reveal">
+                <div>
+                    <h4 class="text-2xl font-bold text-white mb-4">Hello, I'm Jinesh K. Suthar</h4>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        I am a dedicated backend engineer with a profound passion for clean architecture, systems optimization, and handling high-concurrency payment integrations. Over the past 8+ years, I've worked extensively with <strong>PHP (Laravel & CodeIgniter)</strong> and <strong>MySQL</strong> databases to ship production-ready APIs.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        I specialize in architecting complex billing systems (Stripe subscription logic, webhook failsafes, refund protocols), configuring secure identity platforms (Keycloak SSO setups), and optimizing legacy MySQL databases.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3">
+                            <span class="text-emeraldAccent mt-1"><i class="fas fa-check-circle"></i></span>
+                            <div>
+                                <h5 class="text-white font-semibold text-sm">System Scalability</h5>
+                                <p class="text-xs text-gray-500">Handling thousands of daily API executions</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-emeraldAccent mt-1"><i class="fas fa-check-circle"></i></span>
+                            <div>
+                                <h5 class="text-white font-semibold text-sm">Secure Authentication</h5>
+                                <p class="text-xs text-gray-500">Keycloak, SSO, and OAuth configuration</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-emeraldAccent mt-1"><i class="fas fa-check-circle"></i></span>
+                            <div>
+                                <h5 class="text-white font-semibold text-sm">Edge Case Handling</h5>
+                                <p class="text-xs text-gray-500">Webhook retry mechanics and logging</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-emeraldAccent mt-1"><i class="fas fa-check-circle"></i></span>
+                            <div>
+                                <h5 class="text-white font-semibold text-sm">Optimized DB Schemas</h5>
+                                <p class="text-xs text-gray-500">Advanced query indexing & profiling</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-8 relative overflow-hidden group border-white/5 bg-slate-900/30">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-cyanAccent/10 rounded-bl-full flex items-center justify-center text-cyanAccent/30 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-terminal text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-6 mono flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-emeraldAccent animate-pulse"></span> backend_philosophy.json
+                    </h4>
+                    
+                    <div class="mono text-xs text-gray-400 space-y-4 leading-relaxed">
+                        <div>
+                            <span class="text-emeraldAccent font-semibold">const</span> <span class="text-purple-400">developer</span> = {
+                        </div>
+                        <div class="pl-4">
+                            name: <span class="text-amber-300">"Jinesh K. Suthar"</span>,<br>
+                            role: <span class="text-amber-300">"Senior Backend Engineer"</span>,<br>
+                            experience: <span class="text-amber-300">"8+ Years"</span>,<br>
+                            preferredStack: [<span class="text-amber-300">"Laravel"</span>, <span class="text-amber-300">"PHP"</span>, <span class="text-amber-300">"MySQL"</span>, <span class="text-amber-300">"REST APIs"</span>],
+                        </div>
+                        <div>};</div>
+
+                        <div>
+                            <span class="text-emeraldAccent font-semibold">function</span> <span class="text-blue-400">writeSecureCode</span>(inputs) {
+                        </div>
+                        <div class="pl-4">
+                            <span class="text-emeraldAccent">return</span> inputs<br>
+                            .filter(sanitizeInputs)<br>
+                            .handlePaymentWebhooks()<br>
+                            .catch(handleEdgeCases);
+                        </div>
+                        <div>}</div>
+                        
+                        <div class="text-[11px] text-gray-500 italic mt-6 border-t border-white/5 pt-4">
+                            // "I don't just write code — I design systems that handle real-world scale, payment gateways, and boundary exceptions."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Expertise Section -->
+    <section class="py-24 px-6" id="expertise">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-xs uppercase font-extrabold tracking-widest text-cyanAccent mb-3">Core Expertise</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white mb-6">Technical Capabilities</h3>
+                <div class="h-1 w-20 bg-gradient-to-r from-cyanAccent to-emeraldAccent mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+                
+                <!-- Core PHP & Laravel Card -->
+                <div class="glass-panel p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 rounded-lg bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-2xl mb-6">
+                            <i class="fab fa-laravel"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-4">Core PHP, Laravel & CodeIgniter</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Expert development of enterprise-grade, MVC-structured PHP applications. Extensive knowledge of Laravel ecosystems, routing pipelines, Eloquent ORM relationships, middleware configurations, queue workers for background processing, and REST endpoint construction.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Laravel 8-11</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">CodeIgniter</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Composer Package Dev</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">MVC Architecture</span>
+                    </div>
+                </div>
+
+                <!-- Database Optimization Card -->
+                <div class="glass-panel p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 rounded-lg bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-2xl mb-6">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-4">MySQL Performance & Optimization</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Deep experience in MySQL database management, structure tuning, complex JOIN optimization, query execution plan profiling, data index adjustments, and transactions safeguarding. Experienced in handling high load reading/writing pipelines.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Index Tuning</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">MySQL Workbench</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Query Optimization</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Schema Design</span>
+                    </div>
+                </div>
+
+                <!-- APIs & Integration Card -->
+                <div class="glass-panel p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 rounded-lg bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-2xl mb-6">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-4">API Design, Webhooks & Auth</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Designing and maintaining highly secure RESTful API architectures. Skilled in configuring Keycloak, JSON Web Token validation, Single Sign-On integrations, third-party webhook verification protocols, and custom forum user bridges like MyBB.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Keycloak SSO</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Webhooks</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">JWT Auth</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Postman / Swagger</span>
+                    </div>
+                </div>
+
+                <!-- Payment Processing Card -->
+                <div class="glass-panel p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 rounded-lg bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-2xl mb-6">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-4">Payment Gateways & Subscriptions</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Implementing robust checkout experiences and subscription logic. Specialized in Stripe Custom Subscriptions (billing cycles, grace periods, dunning retry attempts), Razorpay payment flows, PayPal integration, and Braintree processing mechanisms.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Stripe Billing</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Razorpay Checkout</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">PayPal API</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/5 text-gray-300 mono border border-white/5">Dunning Management</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Terminal Section -->
+    <section class="py-24 px-6 bg-slate-950/40 border-t border-white/5" id="terminal">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-xs uppercase font-extrabold tracking-widest text-emeraldAccent mb-3">Interactive CLI</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white mb-6">The Jinesh Shell Console</h3>
+                <div class="h-1 w-20 bg-gradient-to-r from-emeraldAccent to-cyanAccent mx-auto"></div>
+            </div>
+
+            <!-- Terminal Component -->
+            <div class="max-w-4xl mx-auto glass-panel overflow-hidden border-white/10 shadow-2xl reveal">
+                
+                <!-- Title Bar -->
+                <div class="bg-[#0b101f] px-6 py-4 flex items-center justify-between border-b border-white/5">
+                    <div class="flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+                        <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
+                        <span class="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
+                        <span class="text-xs text-gray-500 font-semibold uppercase tracking-wider ml-2 font-mono">jinesh_suthar.sh</span>
+                    </div>
+                    <div class="text-xs text-gray-500 mono flex items-center gap-2">
+                        <i class="fas fa-terminal"></i>
+                        <span>bash 5.2</span>
+                    </div>
+                </div>
+
+                <!-- Main Grid Layout: Terminal + Quick Commands Sidebar -->
+                <div class="grid grid-cols-1 md:grid-cols-12">
+                    
+                    <!-- Console Area -->
+                    <div class="md:col-span-8 p-6 bg-[#070b16] min-h-[380px] max-h-[480px] overflow-y-auto mono text-xs sm:text-sm text-gray-300 space-y-4" id="terminal-content">
+                        <!-- Welcome message -->
+                        <div class="text-gray-500">Initializing Jinesh-OS Virtual Shell v1.0.0...</div>
+                        <div class="text-emeraldAccent">
+                            <pre class="text-[10px] leading-tight select-none">
+  _ _                 _     
+ (_) |               | |    
+  _| |__   ___  ___  | |__  
+ | | '_ \ / _ \/ __| | '_ \ 
+ | | | | |  __/\__ \_| | | |
+ |_|_| |_|\___||___(_)_| |_|</pre>
+                        </div>
+                        <div class="text-gray-400">Welcome! Type <span class="text-cyanAccent font-bold">help</span> to view available commands, or click from the quick menu on the right.</div>
+                        
+                        <!-- Dynamic output loaded here -->
+                        <div id="terminal-output-container" class="space-y-4"></div>
+
+                        <!-- Shell Prompt Line -->
+                        <div class="flex items-center gap-2 pt-2" id="prompt-line">
+                            <span class="text-cyanAccent font-bold">visitor@jinesh-portfolio:~$</span>
+                            <input type="text" id="terminal-input" class="bg-transparent border-none outline-none text-emeraldAccent w-full caret-transparent focus:ring-0 p-0" autocomplete="off" autofocus aria-label="Terminal Input">
+                        </div>
+                    </div>
+
+                    <!-- Quick Command Buttons Sidebar -->
+                    <div class="md:col-span-4 bg-[#0a0f1e] p-6 border-t md:border-t-0 md:border-l border-white/5 flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-xs uppercase font-extrabold tracking-wider text-gray-500 mb-4 mono">Quick Commands</h4>
+                            <div class="space-y-2">
+                                <button onclick="runTerminalCmd('about')" class="w-full text-left px-4 py-2.5 rounded-lg border border-white/5 bg-[#0b1122] text-gray-300 hover:text-white hover:border-emeraldAccent/30 text-xs mono flex items-center justify-between group transition-all">
+                                    <span>cat about.md</span>
+                                    <span class="text-gray-600 group-hover:text-emeraldAccent"><i class="fas fa-chevron-right"></i></span>
+                                </button>
+                                <button onclick="runTerminalCmd('skills')" class="w-full text-left px-4 py-2.5 rounded-lg border border-white/5 bg-[#0b1122] text-gray-300 hover:text-white hover:border-emeraldAccent/30 text-xs mono flex items-center justify-between group transition-all">
+                                    <span>composer show skills</span>
+                                    <span class="text-gray-600 group-hover:text-emeraldAccent"><i class="fas fa-chevron-right"></i></span>
+                                </button>
+                                <button onclick="runTerminalCmd('projects')" class="w-full text-left px-4 py-2.5 rounded-lg border border-white/5 bg-[#0b1122] text-gray-300 hover:text-white hover:border-cyanAccent/30 text-xs mono flex items-center justify-between group transition-all">
+                                    <span>git log --oneline projects</span>
+                                    <span class="text-gray-600 group-hover:text-cyanAccent"><i class="fas fa-chevron-right"></i></span>
+                                </button>
+                                <button onclick="runTerminalCmd('contact')" class="w-full text-left px-4 py-2.5 rounded-lg border border-white/5 bg-[#0b1122] text-gray-300 hover:text-white hover:border-cyanAccent/30 text-xs mono flex items-center justify-between group transition-all">
+                                    <span>curl contact_info.json</span>
+                                    <span class="text-gray-600 group-hover:text-cyanAccent"><i class="fas fa-chevron-right"></i></span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="pt-6 border-t border-white/5 mt-6">
+                            <button onclick="runTerminalCmd('clear')" class="w-full py-2 rounded bg-red-500/10 hover:bg-red-500/20 text-red-400 hover:text-red-300 border border-red-500/10 transition-colors text-xs font-bold uppercase tracking-wider mono">
+                                Clear Console
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid Section -->
+    <section class="py-24 px-6" id="projects">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-xs uppercase font-extrabold tracking-widest text-cyanAccent mb-3">My Work</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white mb-6">Completed Deployments</h3>
+                <div class="h-1 w-20 bg-gradient-to-r from-cyanAccent to-emeraldAccent mx-auto"></div>
+            </div>
+
+            <!-- Categories Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-3 mb-12 reveal">
+                <button onclick="filterProjects('all')" class="project-tab-btn active px-6 py-2 rounded-full border border-white/10 hover:border-emeraldAccent/30 text-sm font-semibold bg-[#0d1426] text-white transition-all">All Projects</button>
+                <button onclick="filterProjects('backend')" class="project-tab-btn px-6 py-2 rounded-full border border-white/10 hover:border-emeraldAccent/30 text-sm font-semibold bg-transparent text-gray-400 transition-all">APIs & Backend</button>
+                <button onclick="filterProjects('ecommerce')" class="project-tab-btn px-6 py-2 rounded-full border border-white/10 hover:border-emeraldAccent/30 text-sm font-semibold bg-transparent text-gray-400 transition-all">E-Commerce & Subscriptions</button>
+                <button onclick="filterProjects('portals')" class="project-tab-btn px-6 py-2 rounded-full border border-white/10 hover:border-emeraldAccent/30 text-sm font-semibold bg-transparent text-gray-400 transition-all">Business Portals</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 reveal" id="projects-grid">
+                
+                <!-- Project: Point View Security -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="ecommerce">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">E-Commerce / Live</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/point-view-security-device-trading" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                                <a href="https://point-view-security-device-trading.vercel.app/" target="_blank" class="text-emeraldAccent hover:text-emeraldAccent/80 transition-colors" aria-label="Live Site"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Point View Security</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            An e-commerce platform for trading security devices. Features secure transaction integrations, dynamic catalog indexing, and is fully deployed on Vercel.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Laravel</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">API</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">MySQL</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Vercel</span>
+                    </div>
+                </div>
+
+                <!-- Project: Truhype -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="backend">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">Core Backend</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/truhype" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Truhype</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            Scalable backend pipeline for social platform integration. Heavy focus on webhook reliability, structured payloads, and processing batch background queues.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Laravel Core</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Webhooks</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">RESTful APIs</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Queues</span>
+                    </div>
+                </div>
+
+                <!-- Project: Nigamlife -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="portals">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">Portal / Web App</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/nigamlife" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Nigamlife</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            A community portal and lifestyle web application. Built with user profiles, membership models, content pipelines, and interactive social segments.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">PHP</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">MySQL</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">User Management</span>
+                    </div>
+                </div>
+
+                <!-- Project: Tinu Khaman House -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="ecommerce">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">Retail / Food App</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/tinu-khaman-house" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Tinu Khaman House</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            Order management and menu catalog platform for a regional food establishment. Integrated local payment flows, secure customer authentication, and order queues.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Laravel</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Razorpay</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Order System</span>
+                    </div>
+                </div>
+
+                <!-- Project: Umiya Family Show Room -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="portals">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">Commercial Listing</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/Umiya-Family-Show-Room" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Umiya Show Room</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            Digital showroom platform for displaying catalog clothing items. Built with robust admin upload dashboard, inventory caching, and responsive grids.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">PHP Core</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">MySQL</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">CMS Dashboard</span>
+                    </div>
+                </div>
+
+                <!-- Project: Palak Mewada Beauty Care -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="portals">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">Booking Portal</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/palakmewadabeautycare" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Palak Mewada Salon</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            A customer scheduling and service booking platform. Features calendar scheduling algorithms, service item categorization, and SMS notification alerts.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">CodeIgniter</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">AJAX / jQuery</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Scheduler API</span>
+                    </div>
+                </div>
+
+                <!-- Project: Inmate Search Org -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="backend">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">API Portal / Directory</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/inmate-search-org" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Inmate Search Org</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            A database registry and directory platform featuring advanced MySQL multi-column indexing, fuzzy search optimization, and secure user querying.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">PHP</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">MySQL Indexing</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Fuzzy Search</span>
+                    </div>
+                </div>
+
+                <!-- Project: Manas Tech -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="backend">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">IT Agency Portal</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/manas-tech" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Manas Tech</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            Service catalog and contact gateway portal. Built with secure input validations, custom mailer API adapters, and dynamic project showcase logic.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Laravel</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Mailer API</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Bootstrap</span>
+                    </div>
+                </div>
+
+                <!-- Project: Hospital Directory -->
+                <div class="glass-panel p-6 flex flex-col justify-between group border-white/5 project-card" data-category="portals">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-cyanAccent mono uppercase">Health Directory</span>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/jin35h/hospital-dirctory" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 group-hover:text-cyanAccent transition-colors">Hospital Directory</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-6">
+                            Geographical clinic registry portal allowing users to filter services by region. Implemented spatial query logic in MySQL and custom REST feeds.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">PHP</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Spatial Queries</span>
+                        <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-gray-400 mono">Directory API</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect & Contact Section -->
+    <section class="py-24 px-6 bg-slate-950/20 border-t border-white/5 relative" id="contact">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-xs uppercase font-extrabold tracking-widest text-emeraldAccent mb-3">Contact</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white mb-6">Initialize Conversation</h3>
+                <div class="h-1 w-20 bg-gradient-to-r from-emeraldAccent to-cyanAccent mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start reveal">
+                
+                <!-- Contact info cards -->
+                <div class="lg:col-span-5 space-y-6">
+                    <h4 class="text-xl font-bold text-white mb-4">Direct Connection Channels</h4>
+                    
+                    <!-- Email Copy Card -->
+                    <div class="glass-panel p-6 flex items-center justify-between border-white/5 bg-slate-900/30">
+                        <div class="flex items-center gap-4">
+                            <div class="h-10 w-10 rounded-full bg-emeraldAccent/10 text-emeraldAccent flex items-center justify-center text-lg">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-500 font-semibold uppercase">Email Address</div>
+                                <div class="text-sm font-bold text-white mono" id="email-text">jin35h5uth4r@gmail.com</div>
+                            </div>
+                        </div>
+                        <button onclick="copyEmailToClipboard()" class="h-8 px-3 rounded bg-emeraldAccent/10 hover:bg-emeraldAccent/20 text-emeraldAccent text-xs font-bold uppercase transition-colors mono" title="Copy to clipboard">
+                            Copy
+                        </button>
+                    </div>
+
+                    <!-- Location Card -->
+                    <div class="glass-panel p-6 flex items-center gap-4 border-white/5 bg-slate-900/30">
+                        <div class="h-10 w-10 rounded-full bg-cyanAccent/10 text-cyanAccent flex items-center justify-center text-lg">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-gray-500 font-semibold uppercase">Base Location</div>
+                            <div class="text-sm font-bold text-white">Gujarat, India</div>
+                        </div>
+                    </div>
+
+                    <!-- Social Icons Box -->
+                    <div class="glass-panel p-6 border-white/5 bg-slate-900/30">
+                        <div class="text-xs text-gray-500 font-semibold uppercase mb-4">Social Network Node Bridges</div>
+                        <div class="flex gap-4">
+                            <a href="https://www.linkedin.com/in/jinesh-k-suthar/" target="_blank" class="h-12 w-12 rounded-full border border-white/10 hover:border-emeraldAccent/40 bg-white/5 hover:bg-emeraldAccent/10 text-gray-400 hover:text-white flex items-center justify-center text-xl transition-all" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/jin35h" target="_blank" class="h-12 w-12 rounded-full border border-white/10 hover:border-emeraldAccent/40 bg-white/5 hover:bg-emeraldAccent/10 text-gray-400 hover:text-white flex items-center justify-center text-xl transition-all" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.instagram.com/jinesh_k_suthar/" target="_blank" class="h-12 w-12 rounded-full border border-white/10 hover:border-cyanAccent/40 bg-white/5 hover:bg-cyanAccent/10 text-gray-400 hover:text-white flex items-center justify-center text-xl transition-all" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.facebook.com/jinesh.suthar.3" target="_blank" class="h-12 w-12 rounded-full border border-white/10 hover:border-cyanAccent/40 bg-white/5 hover:bg-cyanAccent/10 text-gray-400 hover:text-white flex items-center justify-center text-xl transition-all" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- API Contact Form -->
+                <div class="lg:col-span-7 glass-panel p-8 border-white/10 bg-slate-900/40 relative">
+                    <div class="absolute top-4 right-4 text-xs font-semibold text-gray-500 uppercase tracking-widest mono">
+                        POST /api/message
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-6">Send Structured Request</h4>
+                    
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-xs uppercase font-extrabold text-gray-500 mb-2 tracking-wider mono">Name (string)</label>
+                                <input type="text" id="name" required class="w-full bg-[#0a0f1e] border border-white/5 focus:border-emeraldAccent focus:ring-1 focus:ring-emeraldAccent rounded-lg px-4 py-3 text-white text-sm outline-none transition-all mono">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-xs uppercase font-extrabold text-gray-500 mb-2 tracking-wider mono">Email (string)</label>
+                                <input type="email" id="email" required class="w-full bg-[#0a0f1e] border border-white/5 focus:border-emeraldAccent focus:ring-1 focus:ring-emeraldAccent rounded-lg px-4 py-3 text-white text-sm outline-none transition-all mono">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="subject" class="block text-xs uppercase font-extrabold text-gray-500 mb-2 tracking-wider mono">Subject (string)</label>
+                            <input type="text" id="subject" required class="w-full bg-[#0a0f1e] border border-white/5 focus:border-emeraldAccent focus:ring-1 focus:ring-emeraldAccent rounded-lg px-4 py-3 text-white text-sm outline-none transition-all mono">
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-xs uppercase font-extrabold text-gray-500 mb-2 tracking-wider mono">Message (text)</label>
+                            <textarea id="message" rows="5" required class="w-full bg-[#0a0f1e] border border-white/5 focus:border-emeraldAccent focus:ring-1 focus:ring-emeraldAccent rounded-lg px-4 py-3 text-white text-sm outline-none transition-all mono"></textarea>
+                        </div>
+
+                        <button type="submit" id="submit-btn" class="w-full py-4 rounded-lg bg-gradient-to-r from-emeraldAccent to-cyanAccent text-darkBg font-bold transition-all shadow-lg hover:shadow-cyanAccent/10 uppercase tracking-widest text-xs mono">
+                            Execute Request()
+                        </button>
+                    </form>
+                    
+                    <!-- Custom toast alert element -->
+                    <div id="toast" class="hidden absolute bottom-6 right-6 left-6 p-4 rounded bg-emeraldAccent/10 border border-emeraldAccent/30 text-emeraldAccent text-xs font-bold mono text-center animate-pulse"></div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 bg-[#05070d]">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <div class="mono text-lg font-bold text-white mb-2">&lt;Jinesh.dev /&gt;</div>
+                <p class="text-xs text-gray-500">Architecting high-availability systems, APIs, and billing channels.</p>
+            </div>
+            
+            <div class="text-xs text-gray-500">
+                &copy; <span id="current-year"></span> Jinesh K. Suthar. All rights reserved. Deployed with precision.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Set dynamic current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Menu toggler
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.className = 'fas fa-bars';
+            } else {
+                icon.className = 'fas fa-times';
+            }
+        });
+
+        // Close mobile menu when links clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileBtn.querySelector('i').className = 'fas fa-bars';
+            });
+        });
+
+        // Typewriter Animation logic for Hero subtitle
+        const roles = [
+            "Senior Backend Engineer",
+            "Laravel & CodeIgniter Developer",
+            "API Architecture Specialist",
+            "Stripe & Payment Systems Architect",
+            "MySQL Tuning Expert"
+        ];
+        
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typewriterEl = document.getElementById('typewriter-text');
+        
+        function type() {
+            const currentRole = roles[roleIndex];
+            if (isDeleting) {
+                typewriterEl.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterEl.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+            }
+            
+            let typeSpeed = isDeleting ? 30 : 80;
+            
+            if (!isDeleting && charIndex === currentRole.length) {
+                typeSpeed = 2000; // Wait at completion
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+                typeSpeed = 500; // Pause before typing next word
+            }
+            
+            setTimeout(type, typeSpeed);
+        }
+        
+        // Start typewriter
+        document.addEventListener('DOMContentLoaded', () => {
+            type();
+            // Trigger first terminal load
+            runTerminalCmd('help');
+        });
+
+        // Scroll Reveal animation trigger
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        function checkReveal() {
+            const triggerBottom = window.innerHeight * 0.85;
+            revealElements.forEach(el => {
+                const elTop = el.getBoundingClientRect().top;
+                if (elTop < triggerBottom) {
+                    el.classList.add('active');
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', checkReveal);
+        window.addEventListener('load', checkReveal);
+
+        // Copy Email to clipboard utility
+        function copyEmailToClipboard() {
+            const email = document.getElementById('email-text').textContent;
+            navigator.clipboard.writeText(email).then(() => {
+                showToast("SUCCESS: Email copied to clipboard clipboard_val = '" + email + "'");
+            }).catch(err => {
+                showToast("ERROR: Failed to copy email to clipboard.");
+            });
+        }
+
+        // Display Custom Toast Alert
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+
+        // Contact API Form handler
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('submit-btn');
+            const originalText = submitBtn.textContent;
+            
+            submitBtn.disabled = true;
+            submitBtn.textContent = "SENDING HTTP PAYLOAD...";
+            
+            const payload = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value
+            };
+
+            setTimeout(() => {
+                showToast("HTTP 201 Created: Message successfully received by Jinesh API.");
+                document.getElementById('contact-form').reset();
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalText;
+                
+                // Print a special submit alert to the terminal too if visible
+                printToTerminal(`\n[API EVENT] Received message from "${payload.name}" <${payload.email}>\nSubject: "${payload.subject}"\nStatus: Successfully queued.`);
+            }, 1500);
+        }
+
+        // Project filter logic
+        function filterProjects(category) {
+            // Update active state in tabs
+            const tabs = document.querySelectorAll('.project-tab-btn');
+            tabs.forEach(tab => {
+                if (tab.textContent.toLowerCase().includes(category) || (category === 'all' && tab.textContent.toLowerCase().includes('all'))) {
+                    tab.classList.add('active', 'bg-[#0d1426]', 'text-white');
+                    tab.classList.remove('bg-transparent', 'text-gray-400');
+                } else {
+                    tab.classList.remove('active', 'bg-[#0d1426]', 'text-white');
+                    tab.classList.add('bg-transparent', 'text-gray-400');
+                }
+            });
+
+            // Filter cards
+            const cards = document.querySelectorAll('.project-card');
+            cards.forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                if (category === 'all' || cardCat === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Terminal Interactive console commands logic
+        const terminalInput = document.getElementById('terminal-input');
+        const terminalOutput = document.getElementById('terminal-output-container');
+        const terminalContainer = document.getElementById('terminal-content');
+
+        // Focus input when clicking anywhere inside terminal box
+        terminalContainer.addEventListener('click', () => {
+            terminalInput.focus();
+        });
+
+        // Key handler
+        terminalInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                const cmd = terminalInput.value.trim();
+                terminalInput.value = '';
+                if (cmd) {
+                    executeCommand(cmd);
+                }
+            }
+        });
+
+        function printToTerminal(text, type = 'normal') {
+            const div = document.createElement('div');
+            
+            if (type === 'command') {
+                div.innerHTML = `<span class="text-cyanAccent font-bold">visitor@jinesh-portfolio:~$</span> <span class="text-white">${text}</span>`;
+            } else if (type === 'error') {
+                div.innerHTML = `<span class="text-red-500 font-semibold">${text}</span>`;
+            } else {
+                // Preserving code style line breaks
+                div.innerHTML = text.replace(/\n/g, '<br>');
+            }
+            
+            terminalOutput.appendChild(div);
+            
+            // Auto scroll to bottom
+            setTimeout(() => {
+                terminalContainer.scrollTop = terminalContainer.scrollHeight;
+            }, 50);
+        }
+
+        function executeCommand(commandStr) {
+            const rawCmd = commandStr.toLowerCase().trim();
+            printToTerminal(commandStr, 'command');
+
+            setTimeout(() => {
+                switch(rawCmd) {
+                    case 'help':
+                        printToTerminal(`Available commands:\n  <span class="text-emeraldAccent font-semibold">about</span>    - Detailed background about Jinesh\n  <span class="text-emeraldAccent font-semibold">skills</span>   - List backend stack details\n  <span class="text-emeraldAccent font-semibold">projects</span> - View all git repository nodes\n  <span class="text-emeraldAccent font-semibold">contact</span>  - Connect endpoints and details\n  <span class="text-emeraldAccent font-semibold">clear</span>    - Wipe command logs`);
+                        break;
+                    case 'clear':
+                        terminalOutput.innerHTML = '';
+                        break;
+                    case 'about':
+                        printToTerminal(`File: about.md\n=================================\nSenior Developer specializing in core system integrity. \nWith over 8 years in the field, I tackle payment gateway logic, subscriptions, Keycloak/SSO, and MySQL optimization. \nI design clean systems to handle boundary cases efficiently.`);
+                        break;
+                    case 'skills':
+                        printToTerminal(`Composer packages & systems inventory:\n---------------------------------\n* <span class="text-cyanAccent">Core:</span> PHP, Laravel 8-11, CodeIgniter\n* <span class="text-cyanAccent">Database:</span> MySQL (Optimizations, index structures, queries profiling)\n* <span class="text-cyanAccent">Integrations:</span> Stripe Billing API, Razorpay Checkout SDK, Braintree, PayPal\n* <span class="text-cyanAccent">Security:</span> Keycloak IAM, OAuth2, SSO User bridges\n* <span class="text-cyanAccent">Tooling:</span> Git, Postman, Linux CLI, Docker`);
+                        break;
+                    case 'projects':
+                        printToTerminal(`Git history list:\n---------------------------------\n* <span class="text-emeraldAccent">point-view-security-device-trading</span> - E-commerce trading site (Vercel)\n* <span class="text-emeraldAccent">truhype</span> - Social system backend architecture\n* <span class="text-emeraldAccent">tinu-khaman-house</span> - Local restaurant ordering app\n* <span class="text-emeraldAccent">nigamlife</span> - Portal & lifestyle web app\n* <span class="text-emeraldAccent">Umiya-Family-Show-Room</span> - Showroom listing application\n* <span class="text-emeraldAccent">palakmewadabeautycare</span> - Clinic scheduler system\n* <span class="text-emeraldAccent">inmate-search-org</span> - Registry query directory\n* <span class="text-emeraldAccent">manas-tech</span> - Corporate IT site`);
+                        break;
+                    case 'contact':
+                        printToTerminal(`Contact variables:\n---------------------------------\n{ \n  "email": "jin35h5uth4r@gmail.com",\n  "linkedin": "https://linkedin.com/in/jinesh-k-suthar",\n  "github": "https://github.com/jin35h",\n  "location": "Gujarat, India"\n}`);
+                        break;
+                    default:
+                        printToTerminal(`bash: command not found: ${commandStr}. Type "help" for a list of endpoints.`, 'error');
+                }
+            }, 100);
+        }
+
+        // Clicking side menu triggers execution
+        function runTerminalCmd(commandStr) {
+            executeCommand(commandStr);
+        }
+    </script>
+</body>
+</html>
