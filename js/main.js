@@ -215,8 +215,10 @@ function initSmoothScrollAndMotion() {
 
     // Metric count-up animation in Hero (non-blocking for LCP)
     document.querySelectorAll('[data-count-to]').forEach((el) => {
-        const endVal = parseInt(el.getAttribute('data-count-to'), 10);
+        const raw = el.getAttribute('data-count-to') || '';
+        const endVal = parseFloat(raw);
         const suffix = el.getAttribute('data-count-suffix') || '';
+        const decimals = raw.includes('.') ? raw.split('.')[1].length : 0;
         if (isNaN(endVal)) return;
 
         const counter = { val: 0 };
@@ -225,7 +227,7 @@ function initSmoothScrollAndMotion() {
             duration: 1.4,
             ease: 'power2.out',
             onUpdate: () => {
-                el.textContent = Math.round(counter.val) + suffix;
+                el.textContent = (decimals > 0 ? counter.val.toFixed(decimals) : Math.round(counter.val)) + suffix;
             }
         });
     });
